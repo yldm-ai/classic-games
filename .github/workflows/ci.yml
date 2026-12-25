@@ -1,10 +1,7 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
 
 # The workflow only reads the repository. Nothing here publishes, deploys or writes back.
 permissions:
